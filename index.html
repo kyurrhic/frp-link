@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Android App Launcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Android App Launcher</h1>
+      <p>Tap a link below to open the app directly on Android.</p>
+    </header>
+
+    <section class="grid" aria-label="Android app links">
+      <a class="card chrome" href="intent://#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.android.chrome;end">
+        <span class="badge" aria-hidden="true">C</span>
+        <span class="meta">
+          <span class="name">Chrome</span>
+          <span class="pkg">com.android.chrome</span>
+        </span>
+      </a>
+
+      <a class="card settings" href="intent://#Intent;action=android.settings.SETTINGS;end">
+        <span class="badge" aria-hidden="true">S</span>
+        <span class="meta">
+          <span class="name">Settings</span>
+          <span class="pkg">android.settings.SETTINGS</span>
+        </span>
+      </a>
+
+      <a class="card messages" href="intent://#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.google.android.apps.messaging;end">
+        <span class="badge" aria-hidden="true">M</span>
+        <span class="meta">
+          <span class="name">Messages</span>
+          <span class="pkg">com.google.android.apps.messaging</span>
+        </span>
+      </a>
+
+      <a class="card google" href="intent://#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.google.android.googlequicksearchbox;end">
+        <span class="badge" aria-hidden="true">G</span>
+        <span class="meta">
+          <span class="name">Google</span>
+          <span class="pkg">com.google.android.googlequicksearchbox</span>
+        </span>
+      </a>
+
+      <a class="card assistant" href="intent://#Intent;action=android.intent.action.VOICE_COMMAND;package=com.google.android.googlequicksearchbox;end">
+        <span class="badge" aria-hidden="true">A</span>
+        <span class="meta">
+          <span class="name">Google Assistant</span>
+          <span class="pkg">VOICE_COMMAND intent</span>
+        </span>
+      </a>
+
+      <a class="card youtube" href="intent://#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.google.android.youtube;end">
+        <span class="badge" aria-hidden="true">Y</span>
+        <span class="meta">
+          <span class="name">YouTube</span>
+          <span class="pkg">com.google.android.youtube</span>
+        </span>
+      </a>
+    </section>
+
+    <footer class="footer">
+      <p>Uses Android <code>intent://</code> links. Works in Android browsers such as Chrome when the corresponding app is installed.</p>
+    </footer>
+  </main>
+</body>
+</html>
