@@ -125,6 +125,10 @@ body {
 .google { --accent: #2563eb; }
 .assistant { --accent: #7c3aed; }
 .youtube { --accent: #dc2626; }
+.playstore { --accent: #059669; }
+.galaxystore { --accent: #db2777; }
+.passcode { --accent: #d97706; }
+.accounts { --accent: #0284c7; }
 
 .footer {
   margin-top: 2rem;
