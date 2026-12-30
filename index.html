@@ -22,11 +22,11 @@
         </span>
       </a>
 
-      <a class="card settings" href="intent://#Intent;action=android.settings.SETTINGS;scheme=package;end">
+      <a class="card settings" href="intent:#Intent;action=android.settings.SETTINGS;end">
         <span class="badge" aria-hidden="true">S</span>
         <span class="meta">
           <span class="name">Settings</span>
-          <span class="pkg">android.settings.SETTINGS (may be blocked)</span>
+          <span class="pkg">android.settings.SETTINGS</span>
         </span>
       </a>
 
@@ -86,19 +86,35 @@
         </span>
       </a>
 
-      <a class="card passcode" href="intent://com.android.settings.password.SetNewPassword#Intent;scheme=android-app;end">
+      <a class="card passcode" href="intent://#Intent;action=android.app.action.CHOOSE_LOCK;package=com.android.settings;end">
         <span class="badge" aria-hidden="true">L</span>
         <span class="meta">
           <span class="name">Passcode Settings</span>
-          <span class="pkg">android-app://com.android.settings (may be blocked)</span>
+          <span class="pkg">android.app.action.CHOOSE_LOCK</span>
         </span>
       </a>
 
-      <a class="card accounts" href="intent://com.android.settings/#Intent;scheme=android-app;action=android.settings.SYNC_SETTINGS;end">
-        <span class="badge" aria-hidden="true">AC</span>
+      <a class="card wifi" href="intent:#Intent;action=android.settings.WIFI_SETTINGS;end">
+        <span class="badge" aria-hidden="true">W</span>
         <span class="meta">
-          <span class="name">Account Settings</span>
-          <span class="pkg">android-app://com.android.settings (may be blocked)</span>
+          <span class="name">Wi-Fi Settings</span>
+          <span class="pkg">android.settings.WIFI_SETTINGS</span>
+        </span>
+      </a>
+
+      <a class="card accessibility" href="intent:#Intent;action=android.settings.ACCESSIBILITY_SETTINGS;end">
+        <span class="badge" aria-hidden="true">Ac</span>
+        <span class="meta">
+          <span class="name">Accessibility Settings</span>
+          <span class="pkg">android.settings.ACCESSIBILITY_SETTINGS</span>
+        </span>
+      </a>
+
+      <a class="card secretcode" href="tel:*#0*#">
+        <span class="badge" aria-hidden="true">#</span>
+        <span class="meta">
+          <span class="name">Secret Code</span>
+          <span class="pkg">tel:*#0*#</span>
         </span>
       </a>
     </section>

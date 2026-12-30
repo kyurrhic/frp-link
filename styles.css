@@ -129,7 +129,9 @@ body {
 .playstore { --accent: #059669; }
 .galaxystore { --accent: #db2777; }
 .passcode { --accent: #d97706; }
-.accounts { --accent: #0284c7; }
+.wifi { --accent: #0284c7; }
+.accessibility { --accent: #0d9488; }
+.secretcode { --accent: #64748b; }
 
 .footer {
   margin-top: 2rem;
